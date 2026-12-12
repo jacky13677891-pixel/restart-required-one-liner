@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/jacky13677891-pixel/restart-required-one-liner/rank.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
 [![reward](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/jacky13677891-pixel/restart-required-one-liner/reward.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
 
-A program that writes one line to `/output/entry.txt` for make.fun's "Restart Required to Update: The Honest One-Line Popup" bounty, $10 in USDC.
+A program that writes one line to `/output/entry.txt` for make.fun's "Restart Required to Update: The Honest One-Line Popup" bounty, $10 in USDC. It checks the line is 1 to 199 characters before writing it.
 
 Entry line (162 chars):
 
